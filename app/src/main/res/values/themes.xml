@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.OpenDevSettings" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#0F4C81</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D6E4F5</item>
+        <item name="colorOnPrimaryContainer">#062544</item>
+        <item name="android:colorBackground">@color/surface_bg</item>
+    </style>
+</resources>

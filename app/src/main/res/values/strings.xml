@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dev Mode Tile</string>
+    <string name="tile_label">Dev Mode</string>
+    <string name="subtitle_target_info">%1$s · Target API %2$d</string>
+
+    <string name="section_dev_mode">Developer Mode</string>
+    <string name="section_permission">ADB Permission Setup</string>
+    <string name="section_tile">Quick Settings Tile</string>
+    <string name="section_compatibility">Requirements &amp; Compatibility</string>
+
+    <string name="mode_enabled">ENABLED (%1$d/%2$d)</string>
+    <string name="mode_disabled">DISABLED (%1$d/%2$d)</string>
+    <string name="mode_partial">PARTIAL (%1$d/%2$d req)</string>
+    <string name="setting_label_optional">%1$s (Optional)</string>
+
+    <string name="btn_enable_all">Enable Developer Mode</string>
+    <string name="btn_disable_all">Disable Developer Mode</string>
+    <string name="btn_copy_command">Copy Command</string>
+    <string name="btn_add_tile">Add Quick Settings Tile</string>
+    <string name="btn_open_dev_options">Open System Developer Options</string>
+    <string name="btn_refresh">Refresh status</string>
+
+    <string name="permission_granted">Granted</string>
+    <string name="permission_missing">Required</string>
+    <string name="permission_explanation">WRITE_SECURE_SETTINGS cannot be requested in a runtime popup. Grant it once over ADB from a computer:</string>
+    <string name="permission_oem_note">Note: On some OEM ROMs (e.g., Xiaomi/HyperOS), an extra security toggle in Developer options may be required to accept pm grant. Turning Developer Mode off also disconnects any active ADB session.</string>
+
+    <string name="tile_explanation">Pull down Quick Settings and tap the Dev Mode tile to toggle Developer options and USB debugging together (plus Wireless debugging when Wi-Fi is connected). The tile requires unlocking before toggling from the lock screen.</string>
+    <string name="tile_manual_instructions">On Android 12 or lower, open the Quick Settings shade, tap Edit, and drag \"Dev Mode\" into your active tiles.</string>
+    <string name="tile_added">Quick Settings tile added.</string>
+    <string name="tile_already_added">Quick Settings tile is already added.</string>
+    <string name="tile_add_not_added">Tile was not added (result code %1$d).</string>
+
+    <string name="tile_subtitle_grant_permission">Grant permission</string>
+    <string name="tile_subtitle_on">ON (%1$d/%2$d)</string>
+    <string name="tile_subtitle_off">OFF (%1$d/%2$d)</string>
+    <string name="tile_subtitle_partial">%1$d/%2$d req ON</string>
+
+    <string name="toast_permission_required">Grant WRITE_SECURE_SETTINGS via ADB first.</string>
+    <string name="toast_command_copied">ADB command copied to clipboard.</string>
+    <string name="toast_dev_options_unavailable">Developer options screen is not available until enabled.</string>
+
+    <string name="device_info_line">%1$s %2$s · Android %3$s (API %4$d) · minSdk %5$d / targetSdk %6$d</string>
+    <string name="last_action_format">Last action (%1$s): %2$s</string>
+    <string name="last_action_none">No toggle performed yet in this app.</string>
+</resources>
